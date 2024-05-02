@@ -12,7 +12,7 @@ Follow these steps to set up the project on your local machine:
 1. Create a new project and a cluster on MongoDB Atlas.
     
 2. To get the connection string:
-    - From Database Cluster 0 → Click Connect (next to cluster name) → Select Compass → Select `I have MongoDB Compass installed` → Copy the string (<password> will need to be replaced with your cluster password)
+    - From Database Cluster 0 → Click Connect (next to cluster name) → Select Compass → Select `I have MongoDB Compass installed` → Copy the string (`<password>` will need to be replaced with your cluster password)
 
 ## Steps
 
