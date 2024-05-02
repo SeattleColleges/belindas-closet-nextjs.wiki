@@ -48,6 +48,7 @@ Follow these steps to set up the project on your local machine:
     - Update `MONGODB_URI` in `.env` to use your connection string and name of database
     - Update `JWT_SECRET` in `.env`
     - Update `JWT_EXPIRES` in `.env`
+    - Update `PRODUCT_KEY` in `.env`
 
 6. **Run the Application**
     ```bash
