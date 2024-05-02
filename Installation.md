@@ -7,6 +7,13 @@ Follow these steps to set up the project on your local machine:
 - npm (v8.x or higher)
 - MongoDB (v7.x or higher)
 
+## Setup MongoDB Project and Cluster
+
+1. Create a new project and a cluster on MongoDB Atlas.
+    
+2. To get the connection string:
+    - From Database Cluster 0 → Click Connect (next to cluster name) → Select Compass → Select `I have MongoDB Compass installed` → Copy the string (<password> will need to be replaced with your cluster password)
+
 ## Steps
 
 1. **Clone the Repository**
