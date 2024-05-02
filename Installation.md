@@ -41,14 +41,13 @@ Follow these steps to set up the project on your local machine:
       JWT_EXPIRES="1d"
       PRODUCT_KEY=secret
       ```
-    - Update the variables in `.env` as per your local setup
-
-5. **Database Setup**
-    - Start your MongoDB instance
     - Update `MONGODB_URI` in `.env` to use your connection string and name of database
     - Update `JWT_SECRET` in `.env`
     - Update `JWT_EXPIRES` in `.env`
     - Update `PRODUCT_KEY` in `.env`
+
+5. **Database Setup**
+    - Start your MongoDB instance
 
 6. **Run the Application**
     ```bash
