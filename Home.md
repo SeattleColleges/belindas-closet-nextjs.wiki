@@ -1,4 +1,4 @@
-Welcome to the belindas-closet-nextjs wiki!
+Welcome to the Belinda's Closet NextJS wiki!
 
 ## Development
 * [User Story & Issue Naming Conventions](https://github.com/SeattleColleges/belindas-closet/wiki/User-Story-&-Issue-Naming-Conventions)
