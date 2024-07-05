@@ -1,7 +1,7 @@
 Welcome to the Belinda's Closet NextJS wiki!
 
 ## Development
-* [User Story & Issue Naming Conventions](https://github.com/SeattleColleges/belindas-closet/wiki/User-Story-&-Issue-Naming-Conventions)
+* [Issue Naming Convention](https://github.com/SeattleColleges/belindas-closet/wiki/Issue-Naming-Convention)
 * [Git Branch Naming Convention](https://github.com/SeattleColleges/belindas-closet/wiki/Development#git-branch-naming-convention)
 * [Pull Request Guidelines](https://github.com/SeattleColleges/belindas-closet/wiki/Push-Pull-Request-Guidelines)
 
