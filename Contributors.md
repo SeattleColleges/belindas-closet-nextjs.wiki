@@ -1,35 +1,4 @@
 ## Contributors
-### Spring 2024 Student Contributors
-
-- [E Brink](https://github.com/brinkbrink) - Technical Project Manager / Developer
-- [Taylor Papke](https://github.com/taylorpapke) - Technical Project Manager / Product Owner
-- [Nicklas Di Pietro](https://github.com/Seiyaroo) - Technical Project Manager
-- [Hanan Osman](https://github.com/heosman) - Product Owner
-- [Tin Pham](https://github.com/tinpham5614) - Lead Developer
-- [Isaac J](https://github.com/IsaacJrTypes) - Lead Developer
-- [Cameron Shimmin](https://github.com/cshimm) - Lead Developer
-- [Alas Ali](https://github.com/alasali1) - Developer
-- [Ali Sharif](https://github.com/Ali-7s) - Developer
-- [Asfand Tanwer (Ozzy)](https://github.com/Asfand00) - Developer
-- [B. Biruk](https://github.com/gitbiruk2010) - Developer
-- [Bennett Fife](https://github.com/bennettsf) - Developer
-- [Brad](https://github.com/BradleyCharles) - Developer
-- [Diego Cano](https://github.com/Diego-Cano) - Developer
-- [Holly Judge](https://github.com/Aki047) - Developer
-- [Intisar Osman](https://github.com/intisarosman1) - Developer
-- [Joy Zhang](https://github.com/JoyZhang2023) - Developer
-- [Kai Manasse](https://github.com/kaimanasse15) - Developer
-- [Keiffer](https://github.com/keiffer213) - Developer
-- [Lars Swenson](https://github.com/larsswenson) - Developer
-- [Luiz Ramos](https://github.com/Alzavio) - Developer
-- [Marco Bejarano Oseguera](https://github.com/Bejarano03) - Developer
-- [Muhammadou Drammeh](https://github.com/MuhammadNSC) - Developer
-- [NW Miller (Nicholas)](https://github.com/nwm516) - Developer
-- [Nha Pham](https://github.com/nhapham03) - Developer
-- [Nickolas Ramirez](https://github.com/nickolasram) - Developer
-- [Omar Garmela](https://github.com/ogarmela) - Developer
-- [Robel Hailu](https://github.com/Robel-003) - Developer
-- [Troy Pham](https://github.com/TroyFPV48) - Developer
 
 ### Fall 2023 Student Contributors
 
@@ -63,6 +32,38 @@
 - [Robel Hailu](https://github.com/Robel-003) - Product Owner / Developer
 - [Taylor Papke](https://github.com/taylorpapke) - Product Owner / Developer
 - [Tin Pham](https://github.com/tinpham5614) - Developer
+
+### Spring 2024 Student Contributors
+
+- [E Brink](https://github.com/brinkbrink) - Technical Project Manager / Developer
+- [Taylor Papke](https://github.com/taylorpapke) - Technical Project Manager / Product Owner
+- [Nicklas Di Pietro](https://github.com/Seiyaroo) - Technical Project Manager
+- [Hanan Osman](https://github.com/heosman) - Product Owner
+- [Tin Pham](https://github.com/tinpham5614) - Lead Developer
+- [Isaac J](https://github.com/IsaacJrTypes) - Lead Developer
+- [Cameron Shimmin](https://github.com/cshimm) - Lead Developer
+- [Alas Ali](https://github.com/alasali1) - Developer
+- [Ali Sharif](https://github.com/Ali-7s) - Developer
+- [Asfand Tanwer (Ozzy)](https://github.com/Asfand00) - Developer
+- [B. Biruk](https://github.com/gitbiruk2010) - Developer
+- [Bennett Fife](https://github.com/bennettsf) - Developer
+- [Brad](https://github.com/BradleyCharles) - Developer
+- [Diego Cano](https://github.com/Diego-Cano) - Developer
+- [Holly Judge](https://github.com/Aki047) - Developer
+- [Intisar Osman](https://github.com/intisarosman1) - Developer
+- [Joy Zhang](https://github.com/JoyZhang2023) - Developer
+- [Kai Manasse](https://github.com/kaimanasse15) - Developer
+- [Keiffer](https://github.com/keiffer213) - Developer
+- [Lars Swenson](https://github.com/larsswenson) - Developer
+- [Luiz Ramos](https://github.com/Alzavio) - Developer
+- [Marco Bejarano Oseguera](https://github.com/Bejarano03) - Developer
+- [Muhammadou Drammeh](https://github.com/MuhammadNSC) - Developer
+- [NW Miller (Nicholas)](https://github.com/nwm516) - Developer
+- [Nha Pham](https://github.com/nhapham03) - Developer
+- [Nickolas Ramirez](https://github.com/nickolasram) - Developer
+- [Omar Garmela](https://github.com/ogarmela) - Developer
+- [Robel Hailu](https://github.com/Robel-003) - Developer
+- [Troy Pham](https://github.com/TroyFPV48) - Developer
 
 ### Summer 2024 Student Contributors
 
